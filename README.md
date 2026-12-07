@@ -4,14 +4,16 @@
 
 <div align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=EduardoAlmeida10&show_icons=true&theme=tokyonight"
-    height="165"
+    src="https://github-readme-stats-fast.vercel.app/api?username=EduardoAlmeida10&show_icons=true&theme=tokyonight"
+    height="170"
+    alt="GitHub Stats"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=EduardoAlmeida10&layout=compact&theme=tokyonight"
+    src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=EduardoAlmeida10&layout=compact&theme=tokyonight"
     height="170"
+    alt="Top Languages"
   />
-</div> 
+</div>
 </br>
 <div align="center" style="margin-top: 20px;">
   <img src="https://skillicons.dev/icons?i=java,spring,ts,react,nextjs,tailwind,nestjs,postgres,git,nodejs" />
